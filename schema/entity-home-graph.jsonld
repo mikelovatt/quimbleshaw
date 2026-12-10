@@ -1,0 +1,115 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://example.com/#website",
+      "url": "https://example.com/",
+      "name": "[ENTITY NAME]",
+      "description": "Official Entity Home for [ENTITY NAME] by [AUTHOR NAME].",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://publisher.example.com/#organization"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://example.com/#concept",
+      "name": "[ENTITY NAME]",
+      "description": "[CONCISE PLAIN-ENGLISH DEFINITION OF THE CONCEPT OR FRAMEWORK]",
+      "url": "https://example.com/",
+      "mainEntityOfPage": "https://example.com/",
+      "creator": {
+        "@id": "https://author.example.com/about/#person"
+      },
+      "mentions": [
+        {
+          "@type": "Thing",
+          "name": "Google Knowledge Graph",
+          "sameAs": "https://www.wikidata.org/wiki/Q648625"
+        },
+        {
+          "@type": "Thing",
+          "name": "Information Retrieval",
+          "sameAs": "https://www.wikidata.org/wiki/Q816826"
+        },
+        {
+          "@type": "Thing",
+          "name": "JSON-LD",
+          "sameAs": "https://www.wikidata.org/wiki/Q6108942"
+        },
+        {
+          "@type": "Thing",
+          "name": "Search Engine Optimisation",
+          "sameAs": "https://www.wikidata.org/wiki/Q180711"
+        }
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://author.example.com/about/#person",
+      "name": "[AUTHOR NAME]",
+      "url": "https://author.example.com/",
+      "disambiguatingDescription": "[CLEAR FACTUAL DESCRIPTION SEPARATING AUTHOR FROM NAMESAKES]",
+      "jobTitle": "[ROLE]",
+      "worksFor": {
+        "@id": "https://publisher.example.com/#organization"
+      },
+      "sameAs": [
+        "[LINKEDIN URL]",
+        "[ORCID URL]",
+        "[GOODREADS AUTHOR URL]",
+        "[AMAZON AUTHOR CENTRAL URL]"
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://publisher.example.com/#organization",
+      "name": "[PUBLISHER NAME]",
+      "legalName": "[LEGAL ENTITY NAME]",
+      "url": "https://publisher.example.com/",
+      "sameAs": [
+        "[VERIFIED GOOGLE BUSINESS PROFILE / KGMID URL]",
+        "[COMPANY REGISTER URL]",
+        "[CRUNCHBASE URL]"
+      ]
+    },
+    {
+      "@type": "Book",
+      "@id": "https://example.com/#book",
+      "name": "[BOOK TITLE]",
+      "url": "https://example.com/book/",
+      "inLanguage": "en",
+      "author": {
+        "@id": "https://author.example.com/about/#person"
+      },
+      "publisher": {
+        "@id": "https://publisher.example.com/#organization"
+      },
+      "about": {
+        "@id": "https://example.com/#concept"
+      },
+      "isbn": "[13-DIGIT ISBN]",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ASIN",
+          "value": "[AMAZON ASIN]"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI",
+          "value": "[ZENODO WHITEPAPER DOI]"
+        }
+      ],
+      "sameAs": [
+        "[GOOGLE BOOKS URL]",
+        "[AMAZON BOOK URL]",
+        "[GOODREADS BOOK URL]",
+        "[OPEN LIBRARY URL]",
+        "[ZENODO RECORD URL]",
+        "[GITHUB REPO URL]"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://quimbleshaw.io/#website",
+      "url": "https://quimbleshaw.io/",
+      "name": "Quimbleshaw",
+      "description": "Official Entity Home for Quimbleshaw: A Framework for Ranking Unknown Things in Google by Mike Lovatt.",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://www.mandbmarketing.com/#organization"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://quimbleshaw.io/#concept",
+      "name": "Quimbleshaw",
+      "description": "A five-stage entity-first SEO framework (Anchor, Define, Corroborate, Contextualise, Confirm) for establishing unknown concepts, brands, and products in Google's Knowledge Graph.",
+      "url": "https://quimbleshaw.io/",
+      "mainEntityOfPage": "https://quimbleshaw.io/",
+      "subjectOf": {
+        "@id": "https://quimbleshaw.io/#book"
+      },
+      "creator": {
+        "@id": "https://www.mikelovatt.com/about/#person"
+      },
+      "mentions": [
+        {
+          "@type": "Thing",
+          "name": "Google Knowledge Graph",
+          "sameAs": "https://www.wikidata.org/wiki/Q648625"
+        },
+        {
+          "@type": "Thing",
+          "name": "Information Retrieval",
+          "sameAs": "https://www.wikidata.org/wiki/Q816826"
+        },
+        {
+          "@type": "Thing",
+          "name": "Structured Data (JSON-LD)",
+          "sameAs": "https://www.wikidata.org/wiki/Q6108942"
+        },
+        {
+          "@type": "Thing",
+          "name": "Search Engine Optimisation",
+          "sameAs": "https://www.wikidata.org/wiki/Q180711"
+        }
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.mikelovatt.com/about/#person",
+      "name": "Mike Lovatt",
+      "url": "https://www.mikelovatt.com/",
+      "disambiguatingDescription": "SEO strategist and author of books on search engine optimisation and sports betting, founder of M&B Marketing.",
+      "jobTitle": "SEO Strategist and Author",
+      "worksFor": {
+        "@id": "https://www.mandbmarketing.com/#organization"
+      },
+      "sameAs": [
+        "https://x.com/mikey1090",
+        "https://www.youtube.com/@mikelovatt123",
+        "https://www.linkedin.com/in/mike-lovatt-86a91589",
+        "https://www.goodreads.com/author/show/6042590.Mike_Lovatt",
+        "https://www.amazon.co.uk/stores/author/B0GP8TWHX9",
+        "https://www.crunchbase.com/person/mike-lovatt-1c22",
+        "https://scholar.google.com/citations?user=E_12DSEAAAAJ"
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.mandbmarketing.com/#organization",
+      "name": "M&B Marketing",
+      "alternateName": "M & B Marketing",
+      "legalName": "M&B Marketing SARL",
+      "url": "https://www.mandbmarketing.com",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "SIREN",
+        "value": "837729300"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/mandbmarketing/",
+        "https://www.crunchbase.com/organization/m-b-marketing",
+        "https://annuaire-entreprises.data.gouv.fr/entreprise/m-b-marketing-837729300",
+        "https://www.google.com/search?kgmid=/g/11rqq_4300"
+      ]
+    },
+    {
+      "@type": "Book",
+      "@id": "https://quimbleshaw.io/#book",
+      "name": "Quimbleshaw: A Framework for Ranking Unknown Things in Google",
+      "alternativeHeadline": "A Framework for Ranking Unknown Things in Google",
+      "url": "https://quimbleshaw.io/book/",
+      "bookEdition": "First Edition",
+      "inLanguage": "en",
+      "author": {
+        "@id": "https://www.mikelovatt.com/about/#person"
+      },
+      "publisher": {
+        "@id": "https://www.mandbmarketing.com/#organization"
+      },
+      "about": {
+        "@id": "https://quimbleshaw.io/#concept"
+      }
+    }
+  ]
+}

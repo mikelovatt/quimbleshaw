@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you reference the Quimbleshaw Framework, JSON-LD templates, or Entity SEO glossary, please cite this repository and the official Entity Home at https://quimbleshaw.io."
+type: dataset
+title: "Quimbleshaw: Entity-First SEO Framework Templates and Glossary"
+version: 1.0.0
+date-released: 2026-12-10
+abstract: "Companion JSON-LD @graph templates, structured Entity SEO glossary dataset, and 30-day implementation checklist for the five-stage Quimbleshaw Framework (Anchor, Define, Corroborate, Contextualise, Confirm) by Mike Lovatt, published by M&B Marketing (M&B Marketing SARL)."
+authors:
+  - family-names: "Lovatt"
+    given-names: "Mike"
+    affiliation: "M&B Marketing (M&B Marketing SARL)"
+    website: "https://www.mikelovatt.com/"
+    # orcid: "https://orcid.org/0000-000X-XXXX-XXXX" # Add once Mike's ORCID is registered
+url: "https://quimbleshaw.io"
+repository-code: "https://github.com/mikelovatt/quimbleshaw"
+license: MIT
+keywords:
+  - "Quimbleshaw"
+  - "Entity SEO"
+  - "Google Knowledge Graph"
+  - "Structured Data"
+  - "JSON-LD"
+  - "Information Retrieval"
+  - "Entity Home"
+  - "Knowledge-Based Trust"
+references:
+  - type: book
+    title: "Quimbleshaw: A Framework for Ranking Unknown Things in Google"
+    authors:
+      - family-names: "Lovatt"
+        given-names: "Mike"
+    publisher:
+      name: "M&B Marketing"
+    year: 2026
+    url: "https://quimbleshaw.io/book/"
+    # isbn: "978-..." # Add once paperback ISBN is assigned

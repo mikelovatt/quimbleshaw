@@ -1,0 +1,76 @@
+{
+  "name": "Quimbleshaw Entity SEO Glossary",
+  "version": "1.0.0",
+  "author": {
+    "name": "Mike Lovatt",
+    "id": "https://www.mikelovatt.com/about/#person"
+  },
+  "publisher": {
+    "name": "M&B Marketing",
+    "legalName": "M&B Marketing SARL",
+    "id": "https://www.mandbmarketing.com/#organization"
+  },
+  "entityHome": "https://quimbleshaw.io/",
+  "terms": [
+    {
+      "term": "Entity",
+      "category": "Core Concept",
+      "definition": "A uniquely identifiable person, place, organisation, book, software, or concept stored in Google's Knowledge Graph with a machine ID, type, attributes, and relationships."
+    },
+    {
+      "term": "Entity Home",
+      "category": "Stage 2: Define",
+      "definition": "The single canonical URL Google trusts as the official source of truth for an entity, controlled by the entity's owner."
+    },
+    {
+      "term": "Triple",
+      "category": "Core Concept",
+      "definition": "A three-part factual statement (Subject -> Predicate -> Object) extracted by Google's knowledge systems from prose, tables, and structured data."
+    },
+    {
+      "term": "KGMID",
+      "category": "Identifiers",
+      "definition": "A Knowledge Graph Machine Identifier (/m/... for legacy Freebase or /g/... for modern Knowledge Graph) assigned to a recognised entity."
+    },
+    {
+      "term": "Knowledge Vault",
+      "category": "Research",
+      "definition": "Google Research system (Dong et al., 2014) that fuses web-extracted triples with prior knowledge and assigns each claim a calibrated probability score."
+    },
+    {
+      "term": "Knowledge-Based Trust (KBT)",
+      "category": "Research",
+      "definition": "An endogenous trust model (Dong et al., 2015) that scores web sources by the factual accuracy of their triples rather than incoming backlinks."
+    },
+    {
+      "term": "NavBoost",
+      "category": "Ranking",
+      "definition": "Google's click-based re-ranking system (disclosed in DOJ antitrust trial testimony) operating on a rolling 13-month window of aggregated user interaction signals."
+    },
+    {
+      "term": "The Platform Trap",
+      "category": "Risk",
+      "definition": "When high-authority third-party catalogues (Amazon, Google Books) outrank an entity's own website because they were indexed first or framed as the primary destination."
+    },
+    {
+      "term": "The Navigational Flip",
+      "category": "Ranking",
+      "definition": "The point at which a query shifts from an open relevance contest to a navigational lookup for the entity's official Entity Home."
+    },
+    {
+      "term": "siteFocusScore",
+      "category": "Leak / Architecture",
+      "definition": "A site-wide metric surfaced in the May 2024 Google API leak measuring how tightly a domain concentrates on a single core subject versus drifting across unrelated topics."
+    },
+    {
+      "term": "sameAs",
+      "category": "Structured Data",
+      "definition": "A Schema.org property used inside JSON-LD to link an entity on your site to its verified representations on external databases and profiles."
+    },
+    {
+      "term": "Quimbleshaw Framework",
+      "category": "Methodology",
+      "definition": "A five-stage entity-first SEO methodology (Anchor, Define, Corroborate, Contextualise, Confirm) created by Mike Lovatt and published by M&B Marketing."
+    }
+  ]
+}

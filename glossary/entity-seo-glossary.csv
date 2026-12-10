@@ -1,0 +1,13 @@
+term,category,definition,source_url
+Entity,Core Concept,"A uniquely identifiable person, place, organisation, book, software, or concept stored in Google's Knowledge Graph with a machine ID, type, attributes, and relationships.",https://quimbleshaw.io/framework/
+Entity Home,Stage 2: Define,"The single canonical URL Google trusts as the official source of truth for an entity, controlled by the entity's owner.",https://quimbleshaw.io/framework/
+Triple,Core Concept,"A three-part factual statement (Subject -> Predicate -> Object) extracted by Google's knowledge systems from prose, tables, and structured data.",https://quimbleshaw.io/framework/
+KGMID,Identifiers,"A Knowledge Graph Machine Identifier (/m/... for legacy Freebase or /g/... for modern Knowledge Graph) assigned to a recognised entity.",https://quimbleshaw.io/framework/
+Knowledge Vault,Research,"Google Research system (Dong et al., 2014) that fuses web-extracted triples with prior knowledge and assigns each claim a calibrated probability score.",https://quimbleshaw.io/framework/
+Knowledge-Based Trust (KBT),Research,"An endogenous trust model (Dong et al., 2015) that scores web sources by the factual accuracy of their triples rather than incoming backlinks.",https://quimbleshaw.io/framework/
+NavBoost,Ranking,"Google's click-based re-ranking system (disclosed in DOJ antitrust trial testimony) operating on a rolling 13-month window of aggregated user interaction signals.",https://quimbleshaw.io/framework/
+The Platform Trap,Risk,"When high-authority third-party catalogues (Amazon, Google Books) outrank an entity's own website because they were indexed first or framed as the primary destination.",https://quimbleshaw.io/framework/
+The Navigational Flip,Ranking,"The point at which a query shifts from an open relevance contest to a navigational lookup for the entity's official Entity Home.",https://quimbleshaw.io/framework/
+siteFocusScore,Leak / Architecture,"A site-wide metric surfaced in the May 2024 Google API leak measuring how tightly a domain concentrates on a single core subject versus drifting across unrelated topics.",https://quimbleshaw.io/framework/
+sameAs,Structured Data,"A Schema.org property used inside JSON-LD to link an entity on your site to its verified representations on external databases and profiles.",https://quimbleshaw.io/framework/
+Quimbleshaw Framework,Methodology,"A five-stage entity-first SEO methodology (Anchor, Define, Corroborate, Contextualise, Confirm) created by Mike Lovatt and published by M&B Marketing.",https://quimbleshaw.io/
