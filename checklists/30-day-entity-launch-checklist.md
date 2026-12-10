@@ -1,7 +1,7 @@
 # The 30-Day Entity Launch Checklist (Quimbleshaw Framework)
 
 Official Entity Home: <https://quimbleshaw.io/>
-Author: Mike Lovatt (<https://www.mikelovatt.com/>) · Publisher: M&B Marketing (<https://www.mandbmarketing.com/>)
+Author: Mike Lovatt (<https://www.mikelovatt.com/>) · Publisher: M & B Marketing (<https://www.mandbmarketing.com/>)
 
 ## Week 1: Anchor and Define
 

@@ -4,11 +4,11 @@ type: dataset
 title: "Quimbleshaw: Entity-First SEO Framework Templates and Glossary"
 version: 1.0.0
 date-released: 2026-12-10
-abstract: "Companion JSON-LD @graph templates, structured Entity SEO glossary dataset, and 30-day implementation checklist for the five-stage Quimbleshaw Framework (Anchor, Define, Corroborate, Contextualise, Confirm) by Mike Lovatt, published by M&B Marketing (M&B Marketing SARL)."
+abstract: "Companion JSON-LD @graph templates, structured Entity SEO glossary dataset, and 30-day implementation checklist for the five-stage Quimbleshaw Framework (Anchor, Define, Corroborate, Contextualise, Confirm) by Mike Lovatt, published by M & B Marketing (M & B Marketing SARL)."
 authors:
   - family-names: "Lovatt"
     given-names: "Mike"
-    affiliation: "M&B Marketing (M&B Marketing SARL)"
+    affiliation: "M & B Marketing (M & B Marketing SARL)"
     website: "https://www.mikelovatt.com/"
     # orcid: "https://orcid.org/0000-000X-XXXX-XXXX" # Add once Mike's ORCID is registered
 url: "https://quimbleshaw.io"
@@ -30,7 +30,7 @@ references:
       - family-names: "Lovatt"
         given-names: "Mike"
     publisher:
-      name: "M&B Marketing"
+      name: "M & B Marketing"
     year: 2026
     url: "https://quimbleshaw.io/book/"
     # isbn: "978-..." # Add once paperback ISBN is assigned

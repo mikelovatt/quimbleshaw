@@ -10,4 +10,4 @@ The Platform Trap,Risk,"When high-authority third-party catalogues (Amazon, Goog
 The Navigational Flip,Ranking,"The point at which a query shifts from an open relevance contest to a navigational lookup for the entity's official Entity Home.",https://quimbleshaw.io/framework/
 siteFocusScore,Leak / Architecture,"A site-wide metric surfaced in the May 2024 Google API leak measuring how tightly a domain concentrates on a single core subject versus drifting across unrelated topics.",https://quimbleshaw.io/framework/
 sameAs,Structured Data,"A Schema.org property used inside JSON-LD to link an entity on your site to its verified representations on external databases and profiles.",https://quimbleshaw.io/framework/
-Quimbleshaw Framework,Methodology,"A five-stage entity-first SEO methodology (Anchor, Define, Corroborate, Contextualise, Confirm) created by Mike Lovatt and published by M&B Marketing.",https://quimbleshaw.io/
+Quimbleshaw Framework,Methodology,"A five-stage entity-first SEO methodology (Anchor, Define, Corroborate, Contextualise, Confirm) created by Mike Lovatt and published by M & B Marketing.",https://quimbleshaw.io/

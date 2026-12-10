@@ -2,7 +2,7 @@
 
 **Official Entity Home:** [https://quimbleshaw.io](https://quimbleshaw.io)
 
-**Quimbleshaw** is a five-stage, entity-first Search Engine Optimisation framework created by [Mike Lovatt](https://www.mikelovatt.com/) and documented in his book *Quimbleshaw: A Framework for Ranking Unknown Things in Google*, published by [M&B Marketing](https://www.mandbmarketing.com/) (M&B Marketing SARL).
+**Quimbleshaw** is a five-stage, entity-first Search Engine Optimisation framework created by [Mike Lovatt](https://www.mikelovatt.com/) and documented in his book *Quimbleshaw: A Framework for Ranking Unknown Things in Google*, published by [M & B Marketing](https://www.mandbmarketing.com/) (M & B Marketing SARL).
 
 Built around the **Google Knowledge Graph**, **Information Retrieval**, **Structured Data (JSON-LD)**, and **Search Engine Optimisation**, this repository provides the companion reference artefacts for implementing an Entity Home and closing the corroboration loop:
 
@@ -34,7 +34,7 @@ Built around the **Google Knowledge Graph**, **Information Retrieval**, **Struct
 - **Framework Overview:** <https://quimbleshaw.io/framework/>
 - **Companion Book:** <https://quimbleshaw.io/book/>
 - **Author (Mike Lovatt):** <https://www.mikelovatt.com/> (`@id`: `https://www.mikelovatt.com/about/#person`)
-- **Publisher (M&B Marketing SARL):** <https://www.mandbmarketing.com/> (`@id`: `https://www.mandbmarketing.com/#organization`)
+- **Publisher (M & B Marketing SARL):** <https://www.mandbmarketing.com/> (`@id`: `https://www.mandbmarketing.com/#organization`)
 
 ## Scope Note
 

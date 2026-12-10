@@ -53,7 +53,7 @@
       "@id": "https://www.mikelovatt.com/about/#person",
       "name": "Mike Lovatt",
       "url": "https://www.mikelovatt.com/",
-      "disambiguatingDescription": "SEO strategist and author of books on search engine optimisation and sports betting, founder of M&B Marketing.",
+      "disambiguatingDescription": "SEO strategist and author of books on search engine optimisation and sports betting, founder of M & B Marketing.",
       "jobTitle": "SEO Strategist and Author",
       "worksFor": {
         "@id": "https://www.mandbmarketing.com/#organization"
@@ -71,9 +71,8 @@
     {
       "@type": "Organization",
       "@id": "https://www.mandbmarketing.com/#organization",
-      "name": "M&B Marketing",
-      "alternateName": "M & B Marketing",
-      "legalName": "M&B Marketing SARL",
+      "name": "M & B Marketing",
+      "legalName": "M & B Marketing SARL",
       "url": "https://www.mandbmarketing.com",
       "identifier": {
         "@type": "PropertyValue",
