@@ -34,3 +34,15 @@ references:
     year: 2026
     url: "https://quimbleshaw.io/book/"
     # isbn: "978-..." # Add once paperback ISBN is assigned
+  - type: report
+    title: "The Quimbleshaw Framework: Engineering Knowledge Graph Entity Confidence for Search"
+    authors:
+      - family-names: "Lovatt"
+        given-names: "Mike"
+        orcid: "https://orcid.org/0009-0005-1061-350X"
+    publisher:
+      name: "M & B Marketing"
+    year: 2026
+    version: "1.0"
+    doi: "10.5281/zenodo.25234942"
+    url: "https://zenodo.org/records/25234942"
