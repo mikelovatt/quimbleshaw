@@ -1,0 +1,43 @@
+{
+  "title": "Quimbleshaw: Entity-First SEO Framework Templates and Glossary",
+  "upload_type": "dataset",
+  "version": "1.0.0",
+  "description": "<p>Open templates and reference data for the Quimbleshaw framework by Mike Lovatt (M &amp; B Marketing). The repository holds JSON-LD @graph templates for an official entity website, an entity SEO glossary in CSV and JSON, and a 30-day launch checklist.</p><p>It accompanies the whitepaper <em>The Quimbleshaw Framework: Engineering Knowledge Graph Entity Confidence for Search</em> (DOI 10.5281/zenodo.25234942) and the book <em>Quimbleshaw: A Framework for Ranking Unknown Things in Google</em>. Official site: <a href=\"https://quimbleshaw.io/\">https://quimbleshaw.io/</a></p>",
+  "creators": [
+    {
+      "name": "Lovatt, Mike",
+      "orcid": "0009-0005-1061-350X",
+      "affiliation": "M & B Marketing"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Quimbleshaw",
+    "Entity SEO",
+    "Google Knowledge Graph",
+    "Structured Data",
+    "JSON-LD",
+    "Information Retrieval"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://quimbleshaw.io/",
+      "relation": "isDocumentedBy",
+      "resource_type": "publication-other",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.25234942",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://quimbleshaw.io/book/",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-book",
+      "scheme": "url"
+    }
+  ],
+  "language": "eng"
+}
