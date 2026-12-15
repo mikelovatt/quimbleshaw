@@ -10,7 +10,7 @@ authors:
     given-names: "Mike"
     affiliation: "M & B Marketing (M & B Marketing SARL)"
     website: "https://www.mikelovatt.com/"
-    # orcid: "https://orcid.org/0000-000X-XXXX-XXXX" # Add once Mike's ORCID is registered
+    orcid: "https://orcid.org/0009-0005-1061-350X"
 url: "https://quimbleshaw.io"
 repository-code: "https://github.com/mikelovatt/quimbleshaw"
 license: MIT
